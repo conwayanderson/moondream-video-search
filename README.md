@@ -2,7 +2,7 @@
 
 AI-powered video search that automatically generates captions using the Moondream vision model, allowing you to search through video content semantically.
 
-Not that this is a very simple starter project. You'll want to implement more robust fuzzy search, storing of the videos, storing of results, etc for a production application.
+Note that this is a very simple starter project. You'll want to implement more robust fuzzy search, storing of the videos, storing of results, etc for a production application.
 
 ## Quick Start
 
